@@ -4,7 +4,7 @@
 SE 3242 — Operating Systems
 
 ## Project
-To be finalized.
+LabOS
 
 ## Technology Stack
 - C
